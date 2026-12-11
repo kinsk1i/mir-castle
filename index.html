@@ -8,7 +8,7 @@
 <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
 <style>
   html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
-  body{display:flex;flex-direction:column;background:#dfe7ea;color:#33201a;font-family:Georgia,serif}
+  body{box-sizing:border-box;padding-top:calc(var(--tg-safe-area-inset-top,0px) + var(--tg-content-safe-area-inset-top,0px));display:flex;flex-direction:column;background:#dfe7ea;color:#33201a;font-family:Georgia,serif}
   h1{font-size:1.3rem;margin:14px 16px 4px}
   p{margin:0 16px 8px}
   model-viewer{flex:1;width:100%;touch-action:none}
